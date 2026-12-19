@@ -1,0 +1,12 @@
+{
+  "name": "bldc-rechner",
+  "version": "1.0.0",
+  "description": "Formeln und Prüfwerkzeuge für BLDC-Motoren: kt, Km, Kennlinie, Fahrwiderstand, Hall-Folge, Wicklungsprüfung, Drohnenmotor-Bezeichnung.",
+  "type": "module",
+  "main": "src/bldc.js",
+  "exports": "./src/bldc.js",
+  "scripts": { "test": "node test/test.js" },
+  "keywords": ["bldc", "brushless", "motor", "kv", "esc", "foc", "hall-sensor", "e-bike", "drone"],
+  "homepage": "https://bldcmotor.de/",
+  "license": "MIT"
+}
